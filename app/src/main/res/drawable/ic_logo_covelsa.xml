@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Escudo Base 3D -->
+    <path
+        android:fillColor="#0A2440"
+        android:pathData="M48,6 L82,18 V46 C82,68 67,86 48,92 C29,86 14,68 14,46 V18 L48,6 Z" />
+    <path
+        android:fillColor="#123B63"
+        android:pathData="M48,10 L78,20 V44 C78,64 64,81 48,87 C32,81 18,64 18,44 V20 L48,10 Z" />
+
+    <!-- Destello Dorado -->
+    <path
+        android:fillColor="#F2A900"
+        android:pathData="M48,14 L74,23 V43 C74,60 62,76 48,81 V14 Z"
+        android:alpha="0.2" />
+
+    <!-- Herramientas Cruzadas (Martillo + Llave) en Dorado -->
+    <!-- Martillo -->
+    <path
+        android:fillColor="#F2A900"
+        android:pathData="M32,30 L40,22 L46,28 L38,36 Z" />
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M36,34 L62,60 L56,66 L30,40 Z" />
+
+    <!-- Llave -->
+    <path
+        android:fillColor="#F2A900"
+        android:pathData="M56,22 C52,22 48,25 48,29 C48,32 50,34 52,35 L30,57 L36,63 L58,41 C59,43 61,45 64,45 C68,45 72,41 72,37 C72,31 66,22 56,22 Z M64,37 C62,37 60,35 60,33 C60,31 62,29 64,29 C66,29 68,31 68,33 C68,35 66,37 64,37 Z" />
+
+    <!-- Tuerca Central -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,40 L54,43 V51 L48,54 L42,51 V43 Z" />
+    <path
+        android:fillColor="#123B63"
+        android:pathData="M48,44 A3,3 0 1,0 48,50 A3,3 0 1,0 48,44 Z" />
+</vector>

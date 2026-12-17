@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Principales COVELSA FERRETERÍA -->
+    <color name="primary_dark_blue">#123B63</color>
+    <color name="primary_dark_blue_darker">#0A2440</color>
+    <color name="primary_blue_light">#1E5288</color>
+    <color name="accent_gold">#F2A900</color>
+    <color name="accent_gold_dark">#C78B00</color>
+    <color name="accent_gold_light">#FFE082</color>
+
+    <!-- Fondos y Neutrales -->
+    <color name="bg_main">#F4F6FB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#1A2533</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="divider_color">#E2E8F0</color>
+
+    <!-- Estados / Badges -->
+    <color name="stock_ok">#10B981</color>
+    <color name="stock_ok_bg">#E6F4EA</color>
+    <color name="stock_low">#EF4444</color>
+    <color name="stock_low_bg">#FEE2E2</color>
+    <color name="warning">#F59E0B</color>
+    <color name="info_blue">#3B82F6</color>
+
+    <!-- Sombras 3D -->
+    <color name="shadow_blue">#0A2440</color>
+    <color name="shadow_gold">#9E6E00</color>
+    <color name="card_border">#E1E8F0</color>
+</resources>

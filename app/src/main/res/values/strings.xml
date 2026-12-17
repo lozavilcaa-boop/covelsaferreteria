@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">COVELSA FERRETERÍA</string>
+    <string name="app_slogan">Soluciones en Ferretería y Construcción</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_inventario">Inventario</string>
+    <string name="nav_ventas">Ventas</string>
+    <string name="nav_reportes">Reportes</string>
+    <string name="nav_perfil">Perfil</string>
+</resources>
